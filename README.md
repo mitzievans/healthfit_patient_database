@@ -26,7 +26,7 @@ The schema normalizes two source CSV files into five related tables:
 
 Splitting allergies and colors into their own tables eliminates repeated values inside single columns, keeps updates consistent, and lets each fact live in exactly one place.
 
-*(Add your ER diagram image here: `![ER Diagram](er_diagram.png)`)*
+![ER Diagram](er_diagram.png)
 
 ## Repository Contents
 
