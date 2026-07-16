@@ -47,9 +47,9 @@ Each analysis query was profiled with EXPLAIN ANALYZE, then re run after adding 
 
 | Query | Index Added | Result |
 |---|---|---|
-| Average rating by brand | idx_fitness_brand_rating on (brand_name, rating) | Faster aggregation *(add your before/after ms)* |
-| Most common tracker among patients | idx_medical_records_tracker_id on (tracker_id) | Faster join *(add your before/after ms)* |
-| Patients with low rated devices | idx_fitness_tracker_id_rating on (tracker_id, rating) | Faster filtered join *(add your before/after ms)* |
+| Average rating by brand | idx_fitness_brand_rating on (brand_name, rating) | Faster aggregation (Reduced from .697 ms to .267 ms) |
+| Most common tracker among patients | idx_medical_records_tracker_id on (tracker_id) | Faster join (Reduced from 61.483 ms to 33.145 ms) |
+| Patients with low rated devices | idx_fitness_tracker_id_rating on (tracker_id, rating) | Faster filtered join (Reduced from 24.339 ms to 17.275 ms) |
 
 ## Privacy and Security Considerations
 
